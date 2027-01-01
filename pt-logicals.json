@@ -1,96 +1,66 @@
 {
   "US": [
     {
-      "domain": "node-us-478.protonvpn.net",
-      "ip": "149.40.51.231",
-      "name": "US-FREE#122",
-      "city": "Seattle",
-      "load": 63,
-      "score": 3.937598897,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-us-467.protonvpn.net",
-      "ip": "95.173.217.225",
-      "name": "US-FREE#118",
-      "city": "Dallas",
-      "load": 69,
-      "score": 3.9461533468,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-us-479.protonvpn.net",
-      "ip": "149.40.51.234",
-      "name": "US-FREE#123",
-      "city": "Seattle",
-      "load": 62,
-      "score": 3.9542292416,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-us-278.protonvpn.net",
-      "ip": "149.22.88.59",
-      "name": "US-FREE#32",
-      "city": "Seattle",
-      "load": 54,
-      "score": 3.9555555461,
+      "domain": "node-us-417.protonvpn.net",
+      "ip": "151.243.141.162",
+      "name": "US-FREE#74",
+      "city": "Secaucus",
+      "load": 59,
+      "score": 3.7910628319,
       "tier": 0,
       "features": 0
     },
     {
-      "domain": "node-us-235.protonvpn.net",
-      "ip": "149.40.58.145",
-      "name": "US-FREE#63",
-      "city": "Los Angeles",
-      "load": 58,
-      "score": 3.956469559,
+      "domain": "node-us-509.protonvpn.net",
+      "ip": "194.180.34.2",
+      "name": "US-FREE#132",
+      "city": "New York",
+      "load": 56,
+      "score": 3.8221831669,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-us-413.protonvpn.net",
+      "ip": "151.243.141.158",
+      "name": "US-FREE#68",
+      "city": "Secaucus",
+      "load": 47,
+      "score": 3.8570177715,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-us-147.protonvpn.net",
+      "ip": "143.244.44.176",
+      "name": "US-FREE#31",
+      "city": "New York",
+      "load": 53,
+      "score": 3.8827289342,
+      "tier": 0,
+      "features": 16
+    },
+    {
+      "domain": "node-us-534.protonvpn.net",
+      "ip": "170.23.224.141",
+      "name": "US-FREE#148",
+      "city": "Washington",
+      "load": 60,
+      "score": 3.886910703,
       "tier": 0,
       "features": 16
     }
   ],
   "CA": [
     {
-      "domain": "node-ca-89.protonvpn.net",
-      "ip": "109.204.35.225",
-      "name": "CA-FREE#36",
-      "city": "Calgary",
-      "load": 47,
-      "score": 4.9591984371,
-      "tier": 0,
-      "features": 0
-    },
-    {
-      "domain": "node-ca-66.protonvpn.net",
-      "ip": "217.138.213.2",
-      "name": "CA-FREE#20",
-      "city": "Montreal",
-      "load": 52,
-      "score": 4.9759093671,
-      "tier": 0,
-      "features": 0
-    },
-    {
       "domain": "node-ca-69.protonvpn.net",
       "ip": "195.242.214.18",
       "name": "CA-FREE#23",
       "city": "Montreal",
-      "load": 44,
-      "score": 4.9774162971,
+      "load": 30,
+      "score": 4.901878908,
       "tier": 0,
       "features": 16
-    },
-    {
-      "domain": "node-ca-67.protonvpn.net",
-      "ip": "217.138.213.50",
-      "name": "CA-FREE#21",
-      "city": "Montreal",
-      "load": 38,
-      "score": 4.9780532311,
-      "tier": 0,
-      "features": 0
     },
     {
       "domain": "node-ca-70.protonvpn.net",
@@ -98,91 +68,111 @@
       "name": "CA-FREE#24",
       "city": "Montreal",
       "load": 35,
-      "score": 4.9797237125,
+      "score": 4.9040053427,
+      "tier": 0,
+      "features": 16
+    },
+    {
+      "domain": "node-ca-66.protonvpn.net",
+      "ip": "217.138.213.2",
+      "name": "CA-FREE#20",
+      "city": "Montreal",
+      "load": 41,
+      "score": 4.9045648262,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-ca-67.protonvpn.net",
+      "ip": "217.138.213.50",
+      "name": "CA-FREE#21",
+      "city": "Montreal",
+      "load": 33,
+      "score": 4.9048577559,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-ca-68.protonvpn.net",
+      "ip": "195.242.214.2",
+      "name": "CA-FREE#22",
+      "city": "Montreal",
+      "load": 42,
+      "score": 4.908223056,
       "tier": 0,
       "features": 16
     }
   ],
   "NL": [
     {
-      "domain": "node-nl-05.protonvpn.net",
-      "ip": "89.39.107.113",
-      "name": "NL-FREE#15",
-      "city": "Amsterdam",
-      "load": 50,
-      "score": 4.9868261358,
-      "tier": 0,
-      "features": 16
-    },
-    {
       "domain": "node-nl-243.protonvpn.net",
       "ip": "185.165.240.23",
       "name": "NL-FREE#217",
       "city": "Amsterdam",
-      "load": 42,
-      "score": 4.9868684647,
+      "load": 37,
+      "score": 4.9832748494,
       "tier": 0,
       "features": 0
     },
     {
-      "domain": "node-nl-113.protonvpn.net",
-      "ip": "185.177.124.206",
-      "name": "NL-FREE#33",
+      "domain": "node-nl-109.protonvpn.net",
+      "ip": "185.177.124.190",
+      "name": "NL-FREE#29",
+      "city": "Amsterdam",
+      "load": 38,
+      "score": 4.9835158289,
+      "tier": 0,
+      "features": 16
+    },
+    {
+      "domain": "node-nl-283.protonvpn.net",
+      "ip": "185.184.195.13",
+      "name": "NL-FREE#257",
+      "city": "Amsterdam",
+      "load": 35,
+      "score": 4.9837617164,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-nl-271.protonvpn.net",
+      "ip": "185.184.195.52",
+      "name": "NL-FREE#245",
       "city": "Amsterdam",
       "load": 41,
-      "score": 4.9870494374,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-nl-129.protonvpn.net",
-      "ip": "169.150.196.145",
-      "name": "NL-FREE#93",
-      "city": "Amsterdam",
-      "load": 49,
-      "score": 4.9871700888,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-nl-261.protonvpn.net",
-      "ip": "212.8.248.176",
-      "name": "NL-FREE#235",
-      "city": "Amsterdam",
-      "load": 48,
-      "score": 4.9874609097,
+      "score": 4.9838953717,
       "tier": 0,
       "features": 0
+    },
+    {
+      "domain": "node-nl-105.protonvpn.net",
+      "ip": "185.183.33.11",
+      "name": "NL-FREE#76",
+      "city": "Amsterdam",
+      "load": 38,
+      "score": 4.9840503974,
+      "tier": 0,
+      "features": 16
     }
   ],
   "JP": [
     {
-      "domain": "node-jp-22.protonvpn.net",
-      "ip": "138.199.21.216",
-      "name": "JP-FREE#9",
+      "domain": "node-jp-28.protonvpn.net",
+      "ip": "37.19.205.202",
+      "name": "JP-FREE#15",
       "city": "Tokyo",
       "load": 82,
-      "score": 4.9930451632,
+      "score": 4.9929913987,
       "tier": 0,
       "features": 16
     },
     {
-      "domain": "node-jp-58.protonvpn.net",
-      "ip": "149.88.103.161",
-      "name": "JP-FREE#33",
+      "domain": "node-jp-26.protonvpn.net",
+      "ip": "212.102.51.247",
+      "name": "JP-FREE#13",
       "city": "Tokyo",
-      "load": 75,
-      "score": 4.9951235775,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-jp-23.protonvpn.net",
-      "ip": "138.199.22.97",
-      "name": "JP-FREE#10",
-      "city": "Tokyo",
-      "load": 83,
-      "score": 4.9979304721,
+      "load": 76,
+      "score": 4.9949590082,
       "tier": 0,
       "features": 16
     },
@@ -191,8 +181,18 @@
       "ip": "37.19.205.150",
       "name": "JP-FREE#12",
       "city": "Tokyo",
-      "load": 84,
-      "score": 4.9983397822,
+      "load": 71,
+      "score": 4.9960055403,
+      "tier": 0,
+      "features": 16
+    },
+    {
+      "domain": "node-jp-23.protonvpn.net",
+      "ip": "138.199.22.97",
+      "name": "JP-FREE#10",
+      "city": "Tokyo",
+      "load": 73,
+      "score": 4.9962858525,
       "tier": 0,
       "features": 16
     },
@@ -201,40 +201,30 @@
       "ip": "138.199.21.198",
       "name": "JP-FREE#14",
       "city": "Tokyo",
-      "load": 78,
-      "score": 4.9996174431,
+      "load": 81,
+      "score": 4.996729743,
       "tier": 0,
       "features": 16
     }
   ],
   "SG": [
     {
-      "domain": "node-sg-51.protonvpn.net",
-      "ip": "134.82.69.7",
-      "name": "SG-FREE#27",
+      "domain": "node-sg-45.protonvpn.net",
+      "ip": "103.216.221.75",
+      "name": "SG-FREE#21",
       "city": "Singapore",
-      "load": 86,
-      "score": 4.9918877325,
+      "load": 82,
+      "score": 4.993025872,
       "tier": 0,
       "features": 0
     },
     {
-      "domain": "node-sg-41.protonvpn.net",
-      "ip": "103.216.221.71",
-      "name": "SG-FREE#17",
+      "domain": "node-sg-27.protonvpn.net",
+      "ip": "149.50.211.154",
+      "name": "SG-FREE#11",
       "city": "Singapore",
-      "load": 75,
-      "score": 4.9957712856,
-      "tier": 0,
-      "features": 0
-    },
-    {
-      "domain": "node-sg-37.protonvpn.net",
-      "ip": "103.216.221.67",
-      "name": "SG-FREE#13",
-      "city": "Singapore",
-      "load": 86,
-      "score": 4.9959352084,
+      "load": 83,
+      "score": 4.993136912,
       "tier": 0,
       "features": 0
     },
@@ -243,52 +233,72 @@
       "ip": "149.50.211.129",
       "name": "SG-FREE#2",
       "city": "Singapore",
-      "load": 89,
-      "score": 4.9967389082,
+      "load": 78,
+      "score": 4.9937599002,
       "tier": 0,
       "features": 0
     },
     {
-      "domain": "node-sg-55.protonvpn.net",
-      "ip": "134.82.69.11",
-      "name": "SG-FREE#31",
+      "domain": "node-sg-47.protonvpn.net",
+      "ip": "134.82.69.3",
+      "name": "SG-FREE#23",
       "city": "Singapore",
-      "load": 88,
-      "score": 4.9968654532,
+      "load": 78,
+      "score": 4.995868524,
+      "tier": 0,
+      "features": 0
+    },
+    {
+      "domain": "node-sg-41.protonvpn.net",
+      "ip": "103.216.221.71",
+      "name": "SG-FREE#17",
+      "city": "Singapore",
+      "load": 87,
+      "score": 4.9959462491,
       "tier": 0,
       "features": 0
     }
   ],
   "NO": [
     {
-      "domain": "node-no-10.protonvpn.net",
-      "ip": "95.173.205.162",
-      "name": "NO-FREE#3",
-      "city": "Oslo",
-      "load": 65,
-      "score": 4.987522611,
-      "tier": 0,
-      "features": 16
-    },
-    {
       "domain": "node-no-11.protonvpn.net",
       "ip": "95.173.205.164",
       "name": "NO-FREE#4",
       "city": "Oslo",
-      "load": 69,
-      "score": 4.9953178056,
+      "load": 60,
+      "score": 4.9886686969,
+      "tier": 0,
+      "features": 16
+    },
+    {
+      "domain": "node-no-10.protonvpn.net",
+      "ip": "95.173.205.162",
+      "name": "NO-FREE#3",
+      "city": "Oslo",
+      "load": 52,
+      "score": 4.9907887054,
       "tier": 0,
       "features": 16
     }
   ],
   "CH": [
     {
+      "domain": "node-ch-20.protonvpn.net",
+      "ip": "149.88.27.232",
+      "name": "CH-FREE#6",
+      "city": "Zurich",
+      "load": 76,
+      "score": 4.983988303,
+      "tier": 0,
+      "features": 16
+    },
+    {
       "domain": "node-ch-53.protonvpn.net",
       "ip": "135.136.39.66",
       "name": "CH-FREE#12",
       "city": "Zurich",
-      "load": 39,
-      "score": 4.9873510329,
+      "load": 50,
+      "score": 4.9855227381,
       "tier": 0,
       "features": 0
     },
@@ -297,18 +307,8 @@
       "ip": "138.199.6.177",
       "name": "CH-FREE#2",
       "city": "Zurich",
-      "load": 84,
-      "score": 4.9898412823,
-      "tier": 0,
-      "features": 16
-    },
-    {
-      "domain": "node-ch-20.protonvpn.net",
-      "ip": "149.88.27.232",
-      "name": "CH-FREE#6",
-      "city": "Zurich",
-      "load": 85,
-      "score": 4.9971173728,
+      "load": 72,
+      "score": 4.9930237284,
       "tier": 0,
       "features": 16
     }
